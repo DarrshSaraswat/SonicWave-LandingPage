@@ -1,0 +1,38 @@
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #000;
+    color: #fff;
+}
+.navbar {
+    background-color: rgba(0, 0, 0, 0.9);
+}
+.hero-section {
+    padding: 100px 0;
+    background: linear-gradient(45deg, #000 50%, #1a1a1a 100%);
+}
+.btn-primary {
+    background-color: #9747FF;
+    border: none;
+    font-weight: 700;
+    padding: 12px 30px;
+    transition: 0.3s;
+}
+.btn-primary:hover {
+    background-color: #7a32d6;
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(151, 71, 255, 0.6);
+}
+.feature-card {
+    background: #111;
+    border: 1px solid #222;
+    padding: 30px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+.feature-card:hover {
+    border-color: #9747FF;
+}
+.product-img {
+    max-width: 100%;
+    border-radius: 10px;
+}
